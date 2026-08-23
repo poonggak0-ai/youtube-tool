@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — YouTube 자동 업로드 도구</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+         font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+         line-height: 1.75; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+  .sub { opacity: .7; margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  nav { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(128,128,128,.35); }
+  nav a { margin-right: 1.25rem; }
+  .en { opacity: .65; font-size: .92rem; }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+
+<h1>개인정보처리방침</h1>
+<p class="sub">YouTube 자동 업로드 도구 · 최종 수정일 2026년 8월 23일</p>
+<p class="en">Privacy Policy for a personal-use YouTube upload tool. The tool collects no user
+data, has no server, and stores its credentials only on the operator's own computer.</p>
+
+<h2>1. 요약</h2>
+<p>
+이 도구는 <strong>운영자 본인 한 사람만</strong> 사용하는 개인용 프로그램입니다.
+다른 사용자를 받지 않으며, 수집하는 개인정보가 없습니다. 서버를 운영하지 않고,
+모든 처리는 운영자의 개인 PC 안에서 이루어집니다.
+</p>
+
+<h2>2. 접근하는 정보</h2>
+<p>Google OAuth를 통해 아래 범위의 권한을 사용합니다.</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/youtube.upload</code><br>
+      운영자 본인 채널에 영상을 업로드하기 위해 사용합니다.</li>
+  <li><code>https://www.googleapis.com/auth/youtube</code><br>
+      업로드한 영상의 썸네일을 설정하고, 승인된 채널이 맞는지 확인하기 위해 사용합니다.</li>
+</ul>
+<p>
+이 권한으로 접근하는 대상은 <strong>운영자 본인이 소유한 YouTube 채널</strong>뿐입니다.
+제3자의 채널이나 계정에는 접근하지 않습니다.
+</p>
+
+<h2>3. 저장하는 정보와 보관 장소</h2>
+<ul>
+  <li><strong>OAuth 토큰</strong> — 운영자 PC의 로컬 파일에만 저장됩니다.
+      외부로 전송하지 않으며, 클라우드에 백업하지 않습니다.</li>
+  <li><strong>업로드 로그</strong> — 실행 시각과 성공/실패 여부를 로컬 텍스트 파일에 기록합니다.
+      개인정보는 포함되지 않습니다.</li>
+</ul>
+<p>토큰이 더 이상 필요 없을 때는 해당 파일을 삭제하는 것만으로 완전히 제거됩니다.</p>
+
+<h2>4. 수집하지 않는 것</h2>
+<ul>
+  <li>방문자·이용자의 개인정보 (이 도구에는 이용자가 없습니다)</li>
+  <li>시청자 데이터, 댓글, 구독자 정보</li>
+  <li>위치 정보, 기기 식별자, 광고 식별자</li>
+</ul>
+
+<h2>5. 제3자 제공 및 판매</h2>
+<p>
+어떤 정보도 제3자에게 제공, 공유, 판매하지 않습니다. 광고 목적으로 사용하지 않으며,
+분석 도구나 추적 스크립트를 사용하지 않습니다.
+</p>
+
+<h2>6. 권한 철회</h2>
+<p>
+운영자는 언제든지 <a href="https://myaccount.google.com/permissions">Google 계정 권한 설정</a>에서
+이 앱의 접근 권한을 철회할 수 있습니다. 철회하면 저장된 토큰은 즉시 무효가 됩니다.
+</p>
+
+<h2>7. YouTube API 서비스</h2>
+<p>
+이 도구는 YouTube API 서비스를 사용합니다. 따라서
+<a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a> 및
+<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 함께 적용됩니다.
+</p>
+
+<h2>8. 변경</h2>
+<p>
+이 방침이 변경되면 이 페이지에 수정일과 함께 반영합니다. 이용자가 없는 개인용 도구이므로
+별도 통지는 하지 않습니다.
+</p>
+
+<h2>9. 문의</h2>
+<p>poonggak0@gmail.com</p>
+
+<nav>
+  <a href="./index.html">홈</a>
+  <a href="./terms.html">이용약관</a>
+</nav>
+
+</body>
+</html>
